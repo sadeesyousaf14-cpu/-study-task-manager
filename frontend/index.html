@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Task Manager</title>
+
+    <!-- Load CSS through FastAPI -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <!-- Main heading -->
+    <h1>Study Task Manager</h1>
+    <p>Manage your study tasks easily.</p>
+
+    <!-- Section 1: Display study tasks -->
+    <section>
+        <h2>My Tasks</h2>
+
+        <ul id="task-list">
+            <li>Learn Python</li>
+            <li>Complete homework</li>
+        </ul>
+    </section>
+
+    <!-- Section 2: Add new tasks -->
+    <section>
+        <h2>Add New Task</h2>
+
+        <form id="task-form">
+            <label for="title">Task Title:</label>
+
+            <input
+                type="text"
+                id="title"
+                name="title"
+                placeholder="Enter task title"
+                required
+            >
+
+            <button type="submit">Add Task</button>
+        </form>
+    </section>
+
+    <!-- Load JavaScript through FastAPI -->
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
+
