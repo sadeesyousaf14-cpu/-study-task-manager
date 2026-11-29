@@ -20,6 +20,7 @@ def load_tasks():
 
 
 def save_tasks(tasks):
+    DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
     with open(DATA_FILE, "w", encoding="utf-8") as file:
         json.dump(tasks, file, indent=4)
 
